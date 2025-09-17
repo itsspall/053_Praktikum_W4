@@ -1,5 +1,32 @@
 package exercise_2;
 
-public class circle {
-    
+public class circle extends shape {
+    private double radius;
+
+    public circle() {
+        super(); // panggil Shape()
+        this.radius = 1.0;
+    }
+
+    public circle(double radius) {
+        super(); 
+        this.radius = radius;
+    }
+
+    public circle(double radius, String color, boolean filled) {
+        super(color, filled); // panggil Shape(color, filled)
+        this.radius = radius;
+    }
+
+    public double getRadius() { return radius; }
+    public void setRadius(double radius) { this.radius = radius; }
+
+    public double getArea() { return Math.PI * radius * radius; }
+    public double getPerimeter() { return 2 * Math.PI * radius; }
+
+    @Override
+    public String toString() {
+        return "A circle with radius=" + radius + 
+               ", which is a subclass of " + super.toString();
+    }
 }
