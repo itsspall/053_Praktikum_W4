@@ -1,5 +1,4 @@
 package exercise_2;
-
 public class circle extends shape {
     private double radius;
 

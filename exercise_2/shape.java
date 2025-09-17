@@ -1,5 +1,4 @@
 package exercise_2;
-
 public class shape {
     private String color;
     private boolean filled;
